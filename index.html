@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>2048 Cube Merge</title>
+<meta name="description" content="2048 CUBE MERGE - CONNECT. MERGE. DOMINATE.">
+<meta name="theme-color" content="#0b0620">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+<header><h1>2048<span>CUBE MERGE</span></h1>
+<div class="stat"><small>BEST</small><b id="best">0</b></div>
+<div class="stat"><small>SCORE</small><b id="score">0</b></div>
+<button id="bSet" aria-label="Settings">⚙️</button><button id="bSnd" aria-label="Sound">🔊</button></header>
+<div id="info"><span id="mode"></span><span id="prev">Connect 3+ matching cubes</span><span id="combo"></span></div>
+<main><canvas id="cv" aria-label="Game board"></canvas></main>
+<footer><button data-a="undo">↶ Undo <i></i></button><button data-a="shuffle">⇄ Shuffle <i></i></button><button data-a="hint">💡 Hint <i></i></button><button data-a="restart">⟲ Restart</button></footer>
+<div id="modal" hidden><div id="box"></div></div>
+</div>
+<script src="game.js"></script>
+</body></html>
